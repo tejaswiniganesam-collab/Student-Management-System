@@ -1,7 +1,1 @@
-016,teju,sce,18
-007,srinu,cse,18
-016,teju,sce,18
-007,srinu,cse,18
-016,teju,sce,18
-007,srinu,cse,18
-013,monika,sce,17
+
